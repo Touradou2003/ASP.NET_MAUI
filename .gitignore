@@ -1,0 +1,19 @@
+## .NET build outputs
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+## SQLite database files
+*.db
+*.db-shm
+*.db-wal
+
+## NuGet
+*.nupkg
+**/packages/
+
+## OS
+.DS_Store
+Thumbs.db
